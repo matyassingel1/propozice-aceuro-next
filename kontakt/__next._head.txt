@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[69595,["/propozice-aceuro-next/_next/static/chunks/12ea44xb4ib.v.js","/propozice-aceuro-next/_next/static/chunks/035nmo3xasono.js"],"ViewportBoundary"]
+3:I[69595,["/propozice-aceuro-next/_next/static/chunks/12ea44xb4ib.v.js","/propozice-aceuro-next/_next/static/chunks/035nmo3xasono.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+5:I[37713,["/propozice-aceuro-next/_next/static/chunks/12ea44xb4ib.v.js","/propozice-aceuro-next/_next/static/chunks/035nmo3xasono.js"],"IconMark"]
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"AC EURO a.s. – Klimatizace, tepelná čerpadla, vzduchotechnika | Brno"}],["$","meta","1",{"name":"description","content":"Největší firma v odvětví na Jižní Moravě. Klimatizace, tepelná čerpadla, vzduchotechnika, měření a regulace, servis. Brno od roku 2007."}],["$","link","2",{"rel":"icon","href":"/propozice-aceuro-next/favicon.ico?favicon.0x3dzn~oxb6tn.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L5","3",{}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"a4oidg-wthysNF0ZZVlJH"}
